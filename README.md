@@ -1,16 +1,14 @@
-# my_first_app
+# ITS-PPB-Flutter
+Repository for Mobile Programming course
 
-A new Flutter project.
+| Name           | NRP        | 
+| ---            | ---        | 
+| Muhammad Thariq Darobi | 5025231163 |
 
-## Getting Started
+## Section 3: Widget intro + Stateless Stateful 
 
-This project is a starting point for a Flutter application.
+<img width="349" height="791" alt="image" src="https://github.com/user-attachments/assets/250c9b36-cd9a-4007-b6f7-a04cc7b65dc9" />
 
-A few resources to get you started if this is your first Flutter project:
+#### Widgets Explanation
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<img width="2712" height="1596" alt="mermaid-diagram-2026-03-17-133743" src="https://github.com/user-attachments/assets/50e1a12b-ed4d-4bf1-a580-e4152d5fe6fd" />
